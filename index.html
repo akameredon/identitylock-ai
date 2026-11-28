@@ -67,6 +67,20 @@ footer{background:#172b25;color:#fff;padding:30px 0 95px}footer .wrap{display:fl
 @media(max-width:900px){.category-grid{grid-template-columns:repeat(3,1fr)}.prompt-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.section-head{align-items:start;flex-direction:column}}
 @media(max-width:600px){header{height:64px}.navlinks a:not(:last-child){display:none}.navlinks{gap:0;font-size:11px}.wrap{width:calc(100% - 32px)}.hero{padding:48px 0 42px}h1{font-size:48px}.lead{font-size:14px}.comparison{grid-template-columns:1fr 24px 1fr;gap:6px}.compare-card{padding:6px}.compare-card img{height:160px}.compare-card p{font-size:10px}.arrow{font-size:18px}.trustinner{gap:10px 18px}.section,.catalogue-section{padding:48px 0}.category-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.category{min-height:118px;padding:13px}.category strong{font-size:16px}.catalogue-top{align-items:stretch;flex-direction:column}.search{width:100%}.prompt-grid{grid-template-columns:1fr}.prompt{padding:13px}.prompt p{min-height:0}.slot{min-height:76px}.dock-inner{gap:10px}.dock-label{font-size:10px}.dock-label small{font-size:9px}.progress{width:90px}.dock-actions{gap:9px}.dock-price{font-size:19px}.dock-actions button{padding:0 10px;font-size:10px}footer .wrap{align-items:flex-start;flex-direction:column}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+.visual-gallery{padding:54px 0 66px;background:#fff}
+.visual-gallery-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:22px}
+.visual-gallery-head h2{font-size:clamp(30px,4vw,44px);margin:6px 0}
+.visual-gallery-head p{max-width:360px;color:var(--muted);font-size:12px;margin:0}
+.visual-gallery-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:210px;gap:10px}
+.visual-gallery-grid a{display:block;overflow:hidden;border-radius:12px;background:#e9eee7;position:relative}
+.visual-gallery-grid a:first-child{grid-row:span 2}
+.visual-gallery-grid a:nth-child(4){grid-column:span 2}
+.visual-gallery-grid img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s}
+.visual-gallery-grid a:hover img{transform:scale(1.035)}
+.visual-gallery-grid a:after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(transparent,#101b17a8)}
+.visual-gallery-grid span{position:absolute;z-index:1;bottom:12px;left:14px;color:#fff;font-size:10px;letter-spacing:1px;text-transform:uppercase}
+@media(max-width:700px){.visual-gallery{padding:42px 0}.visual-gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:155px;gap:8px}.visual-gallery-grid a:first-child{grid-row:span 2}.visual-gallery-grid a:nth-child(4){grid-column:span 1}.visual-gallery-head{align-items:start;flex-direction:column}}
 </style>
 </head>
 <body>
@@ -92,6 +106,21 @@ footer{background:#172b25;color:#fff;padding:30px 0 95px}footer .wrap{display:fl
  </div>
 </section>
 <div class="truststrip"><div class="wrap trustinner"><span><b>16</b> styling prompts</span><span><b>5</b> clear categories</span><span><b>10</b> prompts per order</span><span><b>₦500</b> one-time</span></div></div>
+<section class="visual-gallery" id="visual-library">
+ <div class="wrap">
+  <div class="visual-gallery-head"><div><div class="eyebrow">VISUAL LIBRARY</div><h2>Explore the looks.</h2></div><p>Browse the existing IdentityLock image collection, then choose the prompts you want to use.</p></div>
+  <div class="visual-gallery-grid" aria-label="IdentityLock visual media collection">
+   <a href="/catalogue.html"><img loading="lazy" src="https://zcyxoucbglsyrqzqksjc.supabase.co/storage/v1/object/public/identitylock-media/1793721316733-9eb39dc0-48fa-41b8-a9a8-25a516a19a69-IMG_3134.png" alt="Office shoot visual example"><span>Office shoot · New look</span></a>
+   <a href="/catalogue.html"><img loading="lazy" src="https://zcyxoucbglsyrqzqksjc.supabase.co/storage/v1/object/public/identitylock-media/1793721112151-c0210eae-cc99-48e5-8fa8-74f8334088e9-IMG_1773.jpeg" alt="Office shoot original visual"><span>Office shoot</span></a>
+   <a href="/catalogue.html"><img loading="lazy" src="https://zcyxoucbglsyrqzqksjc.supabase.co/storage/v1/object/public/identitylock-media/1793714678601-28a3fa38-e7be-44de-b5da-da97a3d8ea1d-3ed70693-3e64-4823-9a79-9e2cc058f67a.jpeg" alt="IdentityLock media library image"><span>Visual study</span></a>
+   <a href="/catalogue.html"><img loading="lazy" src="https://zcyxoucbglsyrqzqksjc.supabase.co/storage/v1/object/public/identitylock-media/homepage/1793707279178-IMG_3127.png" alt="IdentityLock homepage visual"><span>Portrait collection</span></a>
+   <a href="/catalogue.html"><img loading="lazy" src="https://zcyxoucbglsyrqzqksjc.supabase.co/storage/v1/object/public/identitylock-media/homepage/1793708432152-e3a3e656-61dd-46a4-92c8-643779ab2ed2.jpeg" alt="IdentityLock homepage visual"><span>Style reference</span></a>
+   <a href="/catalogue.html"><img loading="lazy" src="https://zcyxoucbglsyrqzqksjc.supabase.co/storage/v1/object/public/identitylock-media/homepage/1793707309111-4a098b8d-ccd4-47ec-8731-3f8daef59020.jpeg" alt="IdentityLock homepage visual"><span>Style reference</span></a>
+   <a href="/catalogue.html"><img loading="lazy" src="https://zcyxoucbglsyrqzqksjc.supabase.co/storage/v1/object/public/identitylock-media/homepage/1793708412281-IMG_3121.png" alt="IdentityLock homepage visual"><span>Style reference</span></a>
+  </div>
+  <div class="hero-actions"><a class="primary" href="/catalogue.html">Choose 10 prompts · ₦500</a></div>
+ </div>
+</section>
 <section class="section" id="categories">
  <div class="wrap">
   <div class="section-head"><div><div class="eyebrow">FIND YOUR LOOK</div><h2>Start with the occasion.</h2></div><p>Choose a category to narrow the collection. Explore the collection, then choose any ten from the live catalogue.</p></div>
